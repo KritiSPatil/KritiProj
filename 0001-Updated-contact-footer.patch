@@ -1,0 +1,19 @@
+From 0c35a6b55120c27ec29fef9bc7ae6d08d4d44c01 Mon Sep 17 00:00:00 2001
+From: Kriti <kriti.patil@psiog.com>
+Date: Wed, 13 May 2026 06:46:16 +0530
+Subject: [PATCH 1/2] Updated contact footer
+
+---
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/index.html b/index.html
+index 50bda3c..5dff9d4 100644
+--- a/index.html
++++ b/index.html
+@@ -1 +1 @@
+-<footer>Contact us</footer>
++<footer>Email us at support@gmail.com</footer>
+-- 
+2.53.0.windows.1
+
