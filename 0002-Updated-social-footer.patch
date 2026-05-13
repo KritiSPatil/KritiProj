@@ -1,0 +1,20 @@
+From 69916066f93cd62cf051d79200d0d9444ebb7891 Mon Sep 17 00:00:00 2001
+From: Kriti <kriti.patil@psiog.com>
+Date: Wed, 13 May 2026 06:46:38 +0530
+Subject: [PATCH 2/2] Updated social footer
+
+---
+ index.html | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 index.html
+
+diff --git a/index.html b/index.html
+new file mode 100644
+index 0000000..6d098d6
+--- /dev/null
++++ b/index.html
+@@ -0,0 +1 @@
++<footer>Follow us on Instagram</footer>
+-- 
+2.53.0.windows.1
+
